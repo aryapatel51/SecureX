@@ -1,0 +1,31 @@
+package com.example.ui.theme
+
+import androidx.compose.material3.MaterialTheme
+import androidx.compose.material3.darkColorScheme
+import androidx.compose.runtime.Composable
+import androidx.compose.ui.graphics.Color
+
+private val CyberColorScheme = darkColorScheme(
+    primary = CyberPrimary,
+    secondary = CyberSecondary,
+    tertiary = CyberTertiary,
+    background = CyberBg,
+    surface = CyberSurface,
+    surfaceVariant = CyberSurfaceVariant,
+    onBackground = CyberTextPrimary,
+    onSurface = CyberTextPrimary,
+    onSurfaceVariant = CyberTextSecondary,
+    error = CyberWarning,
+    outline = CyberBorder
+)
+
+@Composable
+fun MyApplicationTheme(
+    content: @Composable () -> Unit
+) {
+    MaterialTheme(
+        colorScheme = CyberColorScheme,
+        typography = Typography,
+        content = content
+    )
+}

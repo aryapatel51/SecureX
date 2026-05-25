@@ -1,0 +1,6 @@
+{
+  "name": "SecureX",
+  "description": "Comprehensive, high-performance, dark-themed Cybersecurity Toolkit including password checker, hash generator, phishing url scanner, training quiz, encrypted notes, breach checker, and learning hub.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
